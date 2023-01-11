@@ -1,9 +1,40 @@
 **Quick Links**
 
 * Full Format
-* Potion Format
+* [Potion Format](https://github.com/The-Epic/BetterItemConfig/wiki/Formatting#potion-format)
 * Lore Format
 * Enchant format
+
+# Full Format
+```yaml
+items:
+  type: player_head
+  name: Cool name
+  amount: 1
+  enchants:
+    mending: 1
+    sharpness: 1
+  lore: 
+    - Lore Line 1
+    - Lore Line 2
+  effects: 
+    SLOW: amp ; time
+  # OR
+  effects: strong_slowness
+  flags:
+    - HIDE_ATTRIBUTES
+  model-data: 23
+  dye: "#ff1a11"
+  texture: totally-real-texture
+  pdc: 
+    pluginName:
+      key:
+        type: STRING
+        value: value1
+      
+```
+Only `type` and `amount` are required
+
 
 # Potion Format
 
