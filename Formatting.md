@@ -1,4 +1,4 @@
-# # Quick Links
+**Quick Links**
 
 * Full Format
 * Potion Format
