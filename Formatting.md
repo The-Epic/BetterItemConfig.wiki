@@ -1,6 +1,6 @@
 **Quick Links**
 
-* Full Format
+* [Full Format](https://github.com/The-Epic/BetterItemConfig/wiki/Formatting/_edit#full-format)
 * [Potion Format](https://github.com/The-Epic/BetterItemConfig/wiki/Formatting#potion-format)
 * Lore Format
 * Enchant format
