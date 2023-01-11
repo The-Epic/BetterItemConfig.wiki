@@ -1,6 +1,6 @@
 # Quick Links
 
-Full Format
-Potion Format
-Lore Format
-Enchant format
+* Full Format
+* Potion Format
+* Lore Format
+* Enchant format
