@@ -28,10 +28,9 @@ items:
   dye: "#ff1a11"
   texture: totally-real-texture
   pdc: 
-    pluginName:
-      key:
-        type: STRING
-        value: value1
+    pluginName:key:
+      type: STRING
+      value: value1
       
 ```
 Only `type` and `amount` are required
