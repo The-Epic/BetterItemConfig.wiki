@@ -11,6 +11,7 @@ items:
   type: player_head
   name: Cool name
   amount: 1
+  author: cool-name
   enchants:
     mending: 1
     sharpness: 1
