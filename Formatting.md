@@ -19,9 +19,19 @@ items:
     - Lore Line 1
     - Lore Line 2
   effects: 
-    SLOW: amp ; time
+    slowness:
+      duration: 60 # seconds
+      amplifier: 5
+      ambient: false
+      particles: false
+      icon: false
+      # The above 3 are only set on ItemFactory.DEFAULT.write() if they are false, can be added as either
   # OR
-  effects: strong_slowness
+  effects:
+    regeneration:
+      upgraded: true # level 2
+      extended: false # longer
+      #ONLY ONE IS APPLICABLE, top is read first
   flags:
     - HIDE_ATTRIBUTES
   model-data: 23
@@ -33,7 +43,7 @@ items:
       value: value1
       
 ```
-Only `type` and `amount` are required
+Only `type` is required
 
 
 # Potion Format
